@@ -14,3 +14,4 @@ out
 
 # local env overrides
 .env*.local
+.firebase/
