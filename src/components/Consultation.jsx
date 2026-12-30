@@ -67,7 +67,7 @@ const Consultation = () => {
                         color: '#000000',
                         textAlign: 'center'
                     }}>
-                        Imaging AI + Cloud
+                        Data + Compute Infrastructure
                     </Typography>
                     <Typography variant="body1" style={{
                         opacity: 0.7,
@@ -75,7 +75,7 @@ const Consultation = () => {
                         color: '#000000',
                         textAlign: 'center'
                     }}>
-                        Tell us about your imaging data, compute needs and models in a free consultation
+                        Tell us about your imaging data, Kubernetes and compute needs, and the models you're developing, in a free consultation
                     </Typography>
                     <Button
                         variant="contained"

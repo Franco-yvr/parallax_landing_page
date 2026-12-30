@@ -63,7 +63,7 @@ const AboutPage = () => {
                         About
                     </Typography>
                     <Typography variant="body1">
-                        TensorGeeks builds cloud infrastructure for imaging AI. We design data platforms as code on Google Cloud, build ML training and labelling pipelines, and share imaging models through open-source notebooks. If you think we can be helpful to you, connect via the Contact Us form on the home page.
+                        TensorGeeks builds data and compute infrastructure for imaging model development. We design data platforms as code on Google Cloud, build ML training and labelling pipelines, and share imaging models through open-source notebooks. If you think we can be helpful to you, connect via the Contact Us form on the home page.
                     </Typography>
                 </Box>
 
@@ -97,7 +97,7 @@ const AboutPage = () => {
                                 Vision
                             </Typography>
                             <Typography variant="body1">
-                                Helping imaging AI teams get the most from their data and infrastructure
+                                Helping imaging model development teams get the most from their data and infrastructure
                             </Typography>
                         </Paper>
                     </Grid>
@@ -151,12 +151,6 @@ const AboutPage = () => {
                                     <ListItemText
                                         primary="Health"
                                         secondary="We recognize a healthy body and mind is foundational"
-                                    />
-                                </ListItem>
-                                <ListItem sx={{ px: 0 }}>
-                                    <ListItemText
-                                        primary="Community"
-                                        secondary="We believe in the power of sharing openly and collaboratively"
                                     />
                                 </ListItem>
                             </List>

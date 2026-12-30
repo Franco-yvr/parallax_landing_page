@@ -192,7 +192,7 @@ function AppAppBar({ mode, toggleColorMode }) {
                                 onClick={() => scrollToSection('highlights')}
                                 className={classes.navButton}
                             >
-                                Projects
+                                Cases
                             </Button>
                             <Button
                                 variant="text"
@@ -246,7 +246,7 @@ function AppAppBar({ mode, toggleColorMode }) {
                                     <MenuItem onClick={() => scrollToSection('features')}>
                                         Services
                                     </MenuItem><MenuItem onClick={() => scrollToSection('highlights')}>
-                                        Projects
+                                        Cases
                                     </MenuItem>
                                     {/* <MenuItem onClick={() => scrollToSection('pricing')}>
                                         Pricing

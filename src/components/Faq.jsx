@@ -85,7 +85,7 @@ export default function FAQ() {
                             opacity: 0.7,
                             color: '#000000'
                         }} gutterBottom className={classes.accordionContent}>
-                            We use Google Cloud and Terraform to define imaging data platforms as code, and build ML training and labelling pipelines on top of them. We also migrate imaging data between clouds and develop imaging classifiers with transfer learning. Use the onboarding call to tell us about your stack and which imaging workflows you want to support.
+                            We use Google Cloud, Terraform and Kubernetes to define imaging data and compute platforms as code, and build ML training and labelling pipelines on top of them. We also migrate imaging data between compute providers and develop imaging classifiers with transfer learning. Use the onboarding call to tell us about your stack and which imaging workflows you want to support.
                         </Typography>
                     </AccordionDetails>
                 </Accordion>
@@ -129,7 +129,7 @@ export default function FAQ() {
                             opacity: 0.7,
                             color: '#000000'
                         }} gutterBottom className={classes.accordionContent}>
-                            TensorGeeks connects data management, compute and model development for imaging AI. Our work includes Terraform-defined Google Cloud infrastructure supporting FDA-track evidence datasets, as well as open-source Kaggle notebooks such as DermAssist. We share what we learn with ML engineers, clinicians and data teams, and have placed 3rd at the Rogers 5G Edge Codeathon and 2nd at the Blockchain@UBC blockathon.
+                            TensorGeeks connects data management, compute and model development for imaging. Our work includes Terraform-defined Google Cloud infrastructure supporting FDA-track evidence datasets, as well as open-source Kaggle notebooks such as DermAssist. We share what we learn with ML engineers, clinicians and data teams, and have placed 3rd at the Rogers 5G Edge Codeathon and 2nd at the Blockchain@UBC blockathon.
                         </Typography>
                     </AccordionDetails>
                 </Accordion>
@@ -143,7 +143,7 @@ export default function FAQ() {
                             fontWeight: 'medium',
                             color: '#000000'
                         }}>
-                            How can TensorGeeks help your imaging AI team?
+                            How can TensorGeeks help your imaging model development team?
                         </Typography>
                     </AccordionSummary>
                     <AccordionDetails>
@@ -151,7 +151,7 @@ export default function FAQ() {
                             opacity: 0.7,
                             color: '#000000'
                         }} gutterBottom className={classes.accordionContent}>
-                            Whether you are moving your first imaging dataset to the cloud or preparing evidence for a regulatory submission, we can take on a focused engagement or support your team over time. We offer architecture reviews, Terraform builds, imaging data migrations, ML training and labelling pipelines, and hands-on model development, scoped to where your project is now.
+                            Whether you are moving your first imaging dataset onto scalable compute or preparing evidence for a regulatory submission, we can take on a focused engagement or support your team over time. We offer architecture reviews, Terraform builds, imaging data migrations, ML training and labelling pipelines, and hands-on model development, scoped to where your project is now.
                         </Typography>
                     </AccordionDetails>
                 </Accordion>

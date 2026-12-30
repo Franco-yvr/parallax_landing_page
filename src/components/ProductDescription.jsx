@@ -37,7 +37,7 @@ export default function ProductDescription() {
             color: '#000000',
             textAlign: 'center'
           }}>
-            Imaging AI Infrastructure
+            Data & Compute Infrastructure
           </Typography>
           <Typography variant="body1" style={{
             opacity: 0.7,
@@ -45,7 +45,7 @@ export default function ProductDescription() {
             color: '#000000',
             textAlign: 'center'
           }}>
-            From scattered scans to reproducible training pipelines, TensorGeeks builds the cloud foundations behind imaging AI.
+            Model development is only as good as the data and compute behind it. From scattered scans to reproducible training pipelines on Kubernetes, TensorGeeks builds the foundations your imaging models are developed on.
           </Typography>
         </GridItem>
       </GridContainer>
@@ -54,7 +54,7 @@ export default function ProductDescription() {
           <GridItem xs={12} sm={12} md={4}>
             <InfoArea
               title="Data Management"
-              description="Organize imaging data on Google Cloud with Terraform, migrate it across clouds, and create one source of truth for training, labelling and FDA-track evidence datasets"
+              description="Organize imaging data on Google Cloud with Terraform, migrate it across compute providers, and create one source of truth for training, labelling and FDA-track evidence datasets"
               icon={CloudUploadIcon}
               iconColor="info"
               vertical
@@ -63,7 +63,7 @@ export default function ProductDescription() {
           <GridItem xs={12} sm={12} md={4}>
             <InfoArea
               title="Compute Management"
-              description="Run reproducible ML training and labelling pipelines on infrastructure as code, with compute that stays cost-aware"
+              description="Run reproducible ML training and labelling pipelines on Kubernetes and infrastructure as code, with GPU compute that scales and stays cost-aware"
               icon={PersonAddIcon}
               iconColor="warning"
               vertical
@@ -72,7 +72,7 @@ export default function ProductDescription() {
           <GridItem xs={12} sm={12} md={4}>
             <InfoArea
               title="Model Development"
-              description="Build imaging classifiers with transfer learning and design evaluations with clinical validation in mind"
+              description="Put that data and compute to work: build imaging classifiers with transfer learning, run training jobs on Kubernetes, and design evaluations with clinical validation in mind"
               icon={ImportantDevicesIcon}
               iconColor="success"
               vertical

@@ -115,7 +115,7 @@ export default function WorkWithUs() {
             color: '#000000',
             textAlign: 'center'
           }}>
-            Tell us about your imaging AI project. We respond on the next business day
+            Tell us about your imaging model development project. We respond on the next business day
           </Typography>
           <form>
             <GridContainer>

@@ -52,7 +52,7 @@ export default function LogoCollection() {
                 align="center"
                 color="textSecondary"
             >
-                Cloud tools for imaging AI, including Google Cloud
+                Data and compute tools for imaging model development
             </Typography>
             <Grid container className={classes.gridContainer}>
                 {logos.map((logo, index) => (

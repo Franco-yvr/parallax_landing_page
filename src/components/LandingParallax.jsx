@@ -220,23 +220,23 @@ export default function Landing() {
                     <GridContainer>
                         <GridItem xs={12} sm={12} md={6}>
                             {/* <h1 className={classes.title}>Use AI in Your {''} */}
-                            <h1 className={classes.title}>Cloud infrastructure for {''}
+                            <h1 className={classes.title}>Data and compute infrastructure for {''}
                                 {/* <h1 className={classes.title}>Apply AI in Your {''} */}
                                 <TextLoop>
                                     {/* <span style={{ color: 'green', fontStyle: 'italic', fontWeight: 'bold', letterSpacing: '2px' }}>Saas</span> */}
-                                    <span style={{ color: 'green', fontStyle: 'italic', fontWeight: 'bold', }}>Imaging AI</span>
+                                    <span style={{ color: 'green', fontStyle: 'italic', fontWeight: 'bold', }}>Imaging Model Development</span>
                                     <span style={{ color: 'green', fontStyle: 'italic', fontWeight: 'bold', }}>Imaging Data</span>
                                     <span style={{ color: 'green', fontStyle: 'italic', fontWeight: 'bold', }}>ML Pipelines</span>
+                                    <span style={{ color: 'green', fontStyle: 'italic', fontWeight: 'bold', }}>Kubernetes Workloads</span>
                                     <span style={{ color: 'green', fontStyle: 'italic', fontWeight: 'bold', }}>Imaging Models</span>
                                     <span style={{ color: 'green', fontStyle: 'italic', fontWeight: 'bold', }}>Imaging Research</span>
-                                    <span style={{ color: 'green', fontStyle: 'italic', fontWeight: 'bold', }}>ML Communities</span>
                                     {/* <span style={{ color: 'green', fontStyle: 'italic', fontWeight: 'bold', }}>API</span> */}
                                     {/* <span style={{ color: 'green', fontStyle: 'italic', fontWeight: 'bold', }}>App</span> */}
                                 </TextLoop>
                             </h1>
                             <h4>
                                 {/* Upload a quick video explaining your aspiring capability to obtain an immediate quote. */}
-                                We build the data, compute and community foundations that take imaging models from research notebooks to regulated, production-grade systems.
+                                We build the data and Kubernetes compute foundations that take imaging model development from research notebooks to regulated, production-grade systems.
                             </h4>
                             <br />
                             <Button 
@@ -270,7 +270,7 @@ export default function Landing() {
                                 },
                             }}
                         >
-                            <DialogTitle id="scroll-dialog-title">Discuss your imaging AI infrastructure</DialogTitle>
+                            <DialogTitle id="scroll-dialog-title">Discuss your model development infrastructure</DialogTitle>
                             <DialogContent dividers={scroll === 'paper'}>
                                 <DialogContentText
                                     id="scroll-dialog-description"
@@ -343,7 +343,7 @@ export default function Landing() {
                                     minRows={15}
                                     value={inputText}
                                     onChange={handleTextInfoChange}
-                                    placeholder="i.e. Please automate this time consuming step..., how can AI resolve this bottleneck..., how to speed up this process..., etc."
+                                    placeholder="i.e. Please automate this time consuming step..., how can model development resolve this bottleneck..., how to speed up this process..., etc."
                                     variant="outlined"
                                     InputProps={{
                                         classes: {
