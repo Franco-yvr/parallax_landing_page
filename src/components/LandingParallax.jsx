@@ -123,6 +123,31 @@ export default function Landing() {
     const [email, setEmail] = useState("");
     const [phone, setPhone] = useState("");
     const [openCalendly, setOpenCalendly] = useState(false);
+    const [preloadCalendly, setPreloadCalendly] = useState(false);
+
+    useEffect(() => {
+        let idleId;
+        let timeoutId;
+        const schedulePreload = () => {
+            if (typeof window.requestIdleCallback === 'function') {
+                idleId = window.requestIdleCallback(() => setPreloadCalendly(true), { timeout: 2000 });
+            } else {
+                timeoutId = window.setTimeout(() => setPreloadCalendly(true), 2000);
+            }
+        };
+        if (document.readyState === 'complete') {
+            schedulePreload();
+        } else {
+            window.addEventListener('load', schedulePreload, { once: true });
+        }
+        return () => {
+            window.removeEventListener('load', schedulePreload);
+            if (idleId !== undefined) window.cancelIdleCallback(idleId);
+            if (timeoutId !== undefined) window.clearTimeout(timeoutId);
+        };
+    }, []);
+
+    const preloadCalendlyNow = () => setPreloadCalendly(true);
     useEffect(() => {
         setEmailFailedFlag(getEmailFailedStatus(emailStatus));
         setEmailSuccessFlag(getEmailSuccessStatus(emailStatus));
@@ -195,23 +220,23 @@ export default function Landing() {
                     <GridContainer>
                         <GridItem xs={12} sm={12} md={6}>
                             {/* <h1 className={classes.title}>Use AI in Your {''} */}
-                            <h1 className={classes.title}>Data Intelligence for your {''}
+                            <h1 className={classes.title}>Cloud infrastructure for {''}
                                 {/* <h1 className={classes.title}>Apply AI in Your {''} */}
                                 <TextLoop>
                                     {/* <span style={{ color: 'green', fontStyle: 'italic', fontWeight: 'bold', letterSpacing: '2px' }}>Saas</span> */}
-                                    <span style={{ color: 'green', fontStyle: 'italic', fontWeight: 'bold', }}>Decisions</span>
-                                    <span style={{ color: 'green', fontStyle: 'italic', fontWeight: 'bold', }}>Workflows</span>
-                                    <span style={{ color: 'green', fontStyle: 'italic', fontWeight: 'bold', }}>Processes</span>
-                                    <span style={{ color: 'green', fontStyle: 'italic', fontWeight: 'bold', }}>Workforce</span>
-                                    <span style={{ color: 'green', fontStyle: 'italic', fontWeight: 'bold', }}>System</span>
-                                    <span style={{ color: 'green', fontStyle: 'italic', fontWeight: 'bold', }}>Application</span>
+                                    <span style={{ color: 'green', fontStyle: 'italic', fontWeight: 'bold', }}>Imaging AI</span>
+                                    <span style={{ color: 'green', fontStyle: 'italic', fontWeight: 'bold', }}>Imaging Data</span>
+                                    <span style={{ color: 'green', fontStyle: 'italic', fontWeight: 'bold', }}>ML Pipelines</span>
+                                    <span style={{ color: 'green', fontStyle: 'italic', fontWeight: 'bold', }}>Imaging Models</span>
+                                    <span style={{ color: 'green', fontStyle: 'italic', fontWeight: 'bold', }}>Imaging Research</span>
+                                    <span style={{ color: 'green', fontStyle: 'italic', fontWeight: 'bold', }}>ML Communities</span>
                                     {/* <span style={{ color: 'green', fontStyle: 'italic', fontWeight: 'bold', }}>API</span> */}
                                     {/* <span style={{ color: 'green', fontStyle: 'italic', fontWeight: 'bold', }}>App</span> */}
                                 </TextLoop>
                             </h1>
                             <h4>
                                 {/* Upload a quick video explaining your aspiring capability to obtain an immediate quote. */}
-                                Deploy machine learning and AI stacks to accelerate your operation
+                                We build the data, compute and community foundations that take imaging models from research notebooks to regulated, production-grade systems.
                             </h4>
                             <br />
                             <Button 
@@ -219,14 +244,19 @@ export default function Landing() {
                                 className={classes.blueButton}
                                 size="large"
                                 onClick={() => {
+                                    setPreloadCalendly(true);
                                     setOpenCalendly(true);
                                 }}
+                                onMouseEnter={preloadCalendlyNow}
+                                onFocus={preloadCalendlyNow}
+                                onTouchStart={preloadCalendlyNow}
                             >
                                 Connect
                             </Button>
                         </GridItem>
                         <Dialog
                             open={openCalendly}
+                            keepMounted
                             onClose={handleClose}
                             scroll={scroll}
                             aria-labelledby="scroll-dialog-title"
@@ -240,17 +270,19 @@ export default function Landing() {
                                 },
                             }}
                         >
-                            <DialogTitle id="scroll-dialog-title">Speak directly with a data engineer</DialogTitle>
+                            <DialogTitle id="scroll-dialog-title">Discuss your imaging AI infrastructure</DialogTitle>
                             <DialogContent dividers={scroll === 'paper'}>
                                 <DialogContentText
                                     id="scroll-dialog-description"
                                     ref={descriptionElementRef}
                                     tabIndex={-1}
                                 >
-                                    <InlineWidget
-                                        url={calendlyLink}
-                                        styles={{ width: '100%', height: '1000px', border: 'none', paddingTop: 50, margin: 0 }}
-                                    />
+                                    { (preloadCalendly || openCalendly) && (
+                                        <InlineWidget
+                                            url={calendlyLink}
+                                            styles={{ width: '100%', height: '1000px', border: 'none', paddingTop: 50, margin: 0 }}
+                                        />
+                                    )}
                                 </DialogContentText>
                             </DialogContent>
                         </Dialog>

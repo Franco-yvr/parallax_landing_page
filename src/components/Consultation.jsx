@@ -6,6 +6,31 @@ import { CALENDLY_URL } from "../config";
 
 const Consultation = () => {
     const [openCalendly, setOpenCalendly] = useState(false);
+    const [preloadCalendly, setPreloadCalendly] = useState(false);
+
+    useEffect(() => {
+        let idleId;
+        let timeoutId;
+        const schedulePreload = () => {
+            if (typeof window.requestIdleCallback === 'function') {
+                idleId = window.requestIdleCallback(() => setPreloadCalendly(true), { timeout: 2000 });
+            } else {
+                timeoutId = window.setTimeout(() => setPreloadCalendly(true), 2000);
+            }
+        };
+        if (document.readyState === 'complete') {
+            schedulePreload();
+        } else {
+            window.addEventListener('load', schedulePreload, { once: true });
+        }
+        return () => {
+            window.removeEventListener('load', schedulePreload);
+            if (idleId !== undefined) window.cancelIdleCallback(idleId);
+            if (timeoutId !== undefined) window.clearTimeout(timeoutId);
+        };
+    }, []);
+
+    const preloadCalendlyNow = () => setPreloadCalendly(true);
     const calendlyLink = CALENDLY_URL
     const [scroll, setScroll] = useState('paper');
     const descriptionElementRef = React.useRef(null);
@@ -42,7 +67,7 @@ const Consultation = () => {
                         color: '#000000',
                         textAlign: 'center'
                     }}>
-                        Data + Intelligence
+                        Imaging AI + Cloud
                     </Typography>
                     <Typography variant="body1" style={{
                         opacity: 0.7,
@@ -50,7 +75,7 @@ const Consultation = () => {
                         color: '#000000',
                         textAlign: 'center'
                     }}>
-                        Setup a free consultation to discuss your problem, solution and goals
+                        Tell us about your imaging data, compute needs and models in a free consultation
                     </Typography>
                     <Button
                         variant="contained"
@@ -62,7 +87,13 @@ const Consultation = () => {
                         }}
                         // component={Link} to="#Pricing"
                         // href={"/#Pricing"}
-                        onClick={() => setOpenCalendly(true)}
+                        onClick={() => {
+                            setPreloadCalendly(true);
+                            setOpenCalendly(true);
+                        }}
+                        onMouseEnter={preloadCalendlyNow}
+                        onFocus={preloadCalendlyNow}
+                        onTouchStart={preloadCalendlyNow}
                     >
                         Free Consultation
                     </Button>
@@ -80,10 +111,11 @@ const Consultation = () => {
                 </Grid>
                 <Dialog
                     open={openCalendly}
+                    keepMounted
                     onClose={handleClose}
                     scroll={scroll}
-                    aria-labelledby="scroll-dialog-title"
-                    aria-describedby="scroll-dialog-description"
+                    aria-labelledby="consultation-dialog-title"
+                    aria-describedby="consultation-dialog-description"
                     maxWidth="sm" // Set to 'lg', 'md', or 'sm' for predefined sizes
                     fullWidth
                     sx={{
@@ -93,17 +125,19 @@ const Consultation = () => {
                         },
                     }}
                 >
-                    <DialogTitle id="scroll-dialog-title">Speak directly with a data engineer</DialogTitle>
+                    <DialogTitle id="consultation-dialog-title">Speak directly with a data engineer</DialogTitle>
                     <DialogContent dividers={scroll === 'paper'}>
                         <DialogContentText
-                            id="scroll-dialog-description"
+                            id="consultation-dialog-description"
                             ref={descriptionElementRef}
                             tabIndex={-1}
                         >
-                            <InlineWidget
-                                url={calendlyLink}
-                                styles={{ width: '100%', height: '1000px', border: 'none', paddingTop: 50, margin: 0 }}
-                            />
+                            { (preloadCalendly || openCalendly) && (
+                                <InlineWidget
+                                    url={calendlyLink}
+                                    styles={{ width: '100%', height: '1000px', border: 'none', paddingTop: 50, margin: 0 }}
+                                />
+                            )}
                         </DialogContentText>
                     </DialogContent>
                 </Dialog>

@@ -107,7 +107,7 @@ export default function Footer() {
                             Join the newsletter
                         </Typography>
                         <Typography variant="body1" style={{ color: '#000000', marginBottom: 16 }}>
-                            Subscribe for monthly updates
+                            TensorGeeks: solid infrastructure for imaging AI. Subscribe for monthly updates.
                         </Typography>
                         <div style={{ display: 'flex', gap: '8px' }}>
                             <TextField

@@ -85,7 +85,7 @@ export default function FAQ() {
                             opacity: 0.7,
                             color: '#000000'
                         }} gutterBottom className={classes.accordionContent}>
-                            We work with a large and constantly evolving set of tools, technologies, languages and platforms. The onboarding call is a great opportunity to share your technical preferences. Every engineer at TensorGeeks carries several years of industry experience, so it's very likely we have worked with your technology stack in the past.
+                            We use Google Cloud and Terraform to define imaging data platforms as code, and build ML training and labelling pipelines on top of them. We also migrate imaging data between clouds and develop imaging classifiers with transfer learning. Use the onboarding call to tell us about your stack and which imaging workflows you want to support.
                         </Typography>
                     </AccordionDetails>
                 </Accordion>
@@ -129,7 +129,7 @@ export default function FAQ() {
                             opacity: 0.7,
                             color: '#000000'
                         }} gutterBottom className={classes.accordionContent}>
-                            TensorGeeks is a network of experienced engineers located in Vancouver. We facilitate access to cutting edge technology in a local market context with in-person support. We maintain our high security and engineering standard by strictly engaging engineers graduated in computer science or computer engineering. We never outsource work to ensure security and quality.
+                            TensorGeeks connects data management, compute and model development for imaging AI. Our work includes Terraform-defined Google Cloud infrastructure supporting FDA-track evidence datasets, as well as open-source Kaggle notebooks such as DermAssist. We share what we learn with ML engineers, clinicians and data teams, and have placed 3rd at the Rogers 5G Edge Codeathon and 2nd at the Blockchain@UBC blockathon.
                         </Typography>
                     </AccordionDetails>
                 </Accordion>
@@ -143,7 +143,7 @@ export default function FAQ() {
                             fontWeight: 'medium',
                             color: '#000000'
                         }}>
-                            What is the final deliverable of an operation audit?
+                            How can TensorGeeks help your imaging AI team?
                         </Typography>
                     </AccordionSummary>
                     <AccordionDetails>
@@ -151,7 +151,7 @@ export default function FAQ() {
                             opacity: 0.7,
                             color: '#000000'
                         }} gutterBottom className={classes.accordionContent}>
-                            Sometimes business owners ask us to audit their operations to identify opportunities for improvement. The outcome of an operation audit is an actionable document detailing opportunities, solutions, and a recommended building blueprint. The blueprints are written as a requirement traceability matrix standard to software engineering, so you are free to continue building with us or to implement using your own resources. Call us for a free consultation and demo.
+                            Whether you are moving your first imaging dataset to the cloud or preparing evidence for a regulatory submission, we can take on a focused engagement or support your team over time. We offer architecture reviews, Terraform builds, imaging data migrations, ML training and labelling pipelines, and hands-on model development, scoped to where your project is now.
                         </Typography>
                     </AccordionDetails>
                 </Accordion>
@@ -174,7 +174,7 @@ export default function FAQ() {
                             color: '#000000'
                         }} gutterBottom className={classes.accordionContent}>
                             You can reach us at <Link> Franco@TensorGeeks.com </Link> or by filling out the Contact Us form above.
-                            We respond within the next business day. A free consultation is an opportunity to learn more about your needs over a 15 minute virtual or phone call. You can also visit our office in Kitsilano, Vancouver on appointment and we can visit your operations if required.
+                            We respond within the next business day. A free consultation is an opportunity to learn more about your imaging data, compute and model development needs over a 15 minute virtual or phone call. You can also visit our office in Kitsilano, Vancouver on appointment and we can visit your operations if required.
                         </Typography>
                     </AccordionDetails>
                 </Accordion>

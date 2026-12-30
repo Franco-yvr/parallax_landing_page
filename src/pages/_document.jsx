@@ -18,6 +18,10 @@ class MyDocument extends Document {
           <meta name="theme-color" content={theme.palette.primary.main} />
           <link rel="preconnect" href="https://fonts.googleapis.com" />
           <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+          <link rel="preconnect" href="https://calendly.com" />
+          <link rel="preconnect" href="https://assets.calendly.com" crossOrigin="anonymous" />
+          <link rel="dns-prefetch" href="https://calendly.com" />
+          <link rel="dns-prefetch" href="https://assets.calendly.com" />
           <link
             rel="stylesheet"
             href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap"

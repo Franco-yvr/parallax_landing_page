@@ -63,7 +63,7 @@ const AboutPage = () => {
                         About
                     </Typography>
                     <Typography variant="body1">
-                        Upwit.ai is a team of data engineers passionate about the intersection of big data and artificial intelligence. We believe better information leads to better decisions, organizations then communities. If you think we can be helpful to you, connect via the Contact Us form on the home page.
+                        TensorGeeks builds cloud infrastructure for imaging AI. We design data platforms as code on Google Cloud, build ML training and labelling pipelines, and share imaging models through open-source notebooks. If you think we can be helpful to you, connect via the Contact Us form on the home page.
                     </Typography>
                 </Box>
 
@@ -97,7 +97,7 @@ const AboutPage = () => {
                                 Vision
                             </Typography>
                             <Typography variant="body1">
-                                Empowering businesses to achieve the full potential of their data
+                                Helping imaging AI teams get the most from their data and infrastructure
                             </Typography>
                         </Paper>
                     </Grid>
@@ -113,7 +113,7 @@ const AboutPage = () => {
                                 Mission
                             </Typography>
                             <Typography variant="body1">
-                                Offer the best expertise, solutions, and continuous support to businesses seeking to leverage data to achieve sustainable growth
+                                Help imaging teams build reproducible, traceable infrastructure for their data, compute and models
                             </Typography>
                         </Paper>
                     </Grid>

@@ -15,39 +15,24 @@ import ThumbUpAltRoundedIcon from '@material-ui/icons/ThumbUpAltRounded';
 const items = [
     {
         icon: <SettingsSuggestIcon />,
-        title: 'UPWIT.AI',
+        title: 'Ultrasound AI Inference',
         description:
-            'Operation performance analysis and insights extraction from large datasets for industrial operations',
+            'Cloud ultrasound AI inference and data platform for an imaging company on an FDA track, built on GCP with Terraform and ML training and labelling pipelines',
+        href: 'https://deepbreathe.ai',
     },
     {
         icon: <BuildRoundedIcon />,
-        title: 'GetInsightLab.com',
+        title: 'Matt3r Technologies',
         description:
-            'Qualitative data transformation, search and augmentation for product managers and customer support',
+            'Data engineering (January to September 2023) at Matt3r, which uses AI to turn vehicle driving data into structured data for safer automated driving',
+        href: 'https://matt3r.ai',
     },
     {
         icon: <ThumbUpAltRoundedIcon />,
-        title: 'LabelCSV.com',
+        title: 'DermAssist',
         description:
-            'Automated data labeling and annotation for customer support and product managers',
-    },
-    {
-        icon: <SupportAgentIcon />,
-        title: 'HSBC Canada',
-        description:
-            'Decentralised batch email campaigns globally to remove departmental bottleneck',
-    },
-    {
-        icon: <SupportAgentIcon />,
-        title: 'North Atlantic Refining',
-        description:
-            'Supply chain directory with smart search for procurement department at North Atlantic Refining',
-    },
-    {
-        icon: <QueryStatsIcon />,
-        title: 'Televet.com',
-        description:
-            'Video call workflow and scheduling for pet owners and veterinary clinics during COVID-19 pandemic',
+            'Open-source Kaggle notebook that classifies photos into 23 skin disease categories from the DermNet dataset using transfer learning',
+        href: 'https://www.kaggle.com/code/frankensteinyvr/dermassist',
     },
 ];
 
@@ -115,14 +100,14 @@ function Highlights() {
               paddingBottom: '20px',
               color: '#000000'
           }}>
-              We build data tools, workflows and strategies to carve your advantage
+              Selected work in imaging AI, data engineering and open-source machine learning
           </Typography>
         </Box>
 
         <Grid container spacing={3}>
           {items.map((item, index) => (
             <Grid item xs={12} sm={6} md={4} key={index}>
-              <Card className={classes.card}>
+              <Card className={classes.card} component="a" href={item.href} target="_blank" rel="noopener noreferrer" style={{ display: 'block', color: 'inherit', textDecoration: 'none' }}>
                 <Box className={classes.icon}>{item.icon}</Box>
                 <div>
                   <Typography variant="h6" style={{ 

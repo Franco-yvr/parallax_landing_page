@@ -6,7 +6,7 @@ export default function Home() {
     <>
       <Head>
         <title>TensorGeeks</title>
-        <meta name="description" content="Data intelligence solutions from TensorGeeks." />
+        <meta name="description" content="TensorGeeks builds cloud infrastructure for imaging AI, covering data management, compute management and model development." />
       </Head>
       <LandingParallax />
     </>
