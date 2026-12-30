@@ -15,10 +15,7 @@ import GridContainer from "../material-ui-assets/components/Grid/GridContainer.j
 import GridItem from "../material-ui-assets/components/Grid/GridItem.js";
 import Button from "@material-ui/core/Button";
 // import Button from "../material-ui-assets/components/CustomButtons/Button.js";
-const Parallax = dynamic(
-    () => import("../material-ui-assets/components/Parallax/Parallax.js"),
-    { ssr: false }
-);
+import Parallax from "../material-ui-assets/components/Parallax/Parallax.js";
 // Third party styles from https://www.creative-tim.com/
 import styles from "../material-ui-assets/jss/material-kit-react/views/landingPage.js";
 // import Snackbar from '@mui/material/Snackbar';
