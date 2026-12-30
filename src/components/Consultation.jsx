@@ -2,10 +2,11 @@ import { Grid, Typography, Button, Box } from '@material-ui/core';
 import React, { useState, useEffect } from 'react';
 import { Dialog, DialogTitle, DialogContent, DialogContentText } from '@material-ui/core';
 import { InlineWidget } from "react-calendly";
+import { CALENDLY_URL } from "../config";
 
 const Consultation = () => {
     const [openCalendly, setOpenCalendly] = useState(false);
-    const calendlyLink = `https://calendly.com/xxxxxxxxxxxxxxxxx/xxxxxxxxxxxxxxxxx`
+    const calendlyLink = CALENDLY_URL
     const [scroll, setScroll] = useState('paper');
     const descriptionElementRef = React.useRef(null);
     const handleClose = () => {

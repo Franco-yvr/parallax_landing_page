@@ -8,3 +8,9 @@ node_modules
 dist
 dist-ssr
 *.local
+# next.js
+.next
+out
+
+# local env overrides
+.env*.local

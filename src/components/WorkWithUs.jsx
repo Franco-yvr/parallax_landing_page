@@ -10,6 +10,7 @@ import Button from "../material-ui-assets/components/CustomButtons/Button.js";
 // Third party styles from https://www.creative-tim.com/
 import styles from "../material-ui-assets/jss/material-kit-react/views/landingPageSections/workStyle.js";
 import emailjs from '@emailjs/browser';
+import { EMAILJS } from "../config";
 import Snackbar from "@material-ui/core/Snackbar";
 import MuiAlert from "@material-ui/lab/Alert";
 import Typography from "@material-ui/core/Typography";
@@ -86,7 +87,7 @@ export default function WorkWithUs() {
       from_user_message: msg
     };
 
-    emailjs.send('service_xxxxxxx', 'template_xxxxxxx', templateParams, 'xxxxxxxxxxxxxxxxxxxxxxx')
+    emailjs.send(EMAILJS.serviceId, EMAILJS.templateId, templateParams, EMAILJS.publicKey)
       .then((result) => {
         console.log(result.text);
         setEmailStatus('success');

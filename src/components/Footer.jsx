@@ -11,6 +11,7 @@ import Link from '@material-ui/core/Link';
 import TextField from '@material-ui/core/TextField';
 import Typography from '@material-ui/core/Typography';
 import emailjs from '@emailjs/browser';
+import { EMAILJS } from "../config";
 import LinkedInIcon from '@material-ui/icons/LinkedIn';
 import TwitterIcon from '@material-ui/icons/Twitter';
 
@@ -63,7 +64,7 @@ export default function Footer() {
             from_user_email: email,
             from_user_message: 'Please add guest to the newsletter'
         };
-        emailjs.send('service_xxxxxxx', 'template_xxxxxxx', templateParams, 'xxxxxxxxxxxxxxxxxxxxxxx')
+        emailjs.send(EMAILJS.serviceId, EMAILJS.templateId, templateParams, EMAILJS.publicKey)
             .then((result) => {
                 console.log(result.text);
                 setSuccessOpen(true);

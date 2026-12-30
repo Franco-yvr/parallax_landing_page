@@ -40,6 +40,7 @@ import Highlights from "./Highlights.jsx";
 import Faq from "./Faq.jsx";
 import Footer from "./Footer.jsx";
 import Consultation from "./Consultation.jsx";
+import { CALENDLY_URL, EMAILJS } from "../config";
 import Brands from "./Brands.jsx";
 const useStyles = makeStyles(theme => ({
     ...styles,
@@ -120,7 +121,7 @@ export default function Landing() {
     const [open, setOpen] = useState(false);
     const [scroll, setScroll] = useState('paper');
     const descriptionElementRef = React.useRef(null);
-    const calendlyLink = `https://calendly.com/xxxxxxxxxxxxxxxxx/xxxxxxxxxxxxxxxxx`
+    const calendlyLink = CALENDLY_URL
     const [name, setName] = useState("");
     const [email, setEmail] = useState("");
     const [phone, setPhone] = useState("");
@@ -177,7 +178,7 @@ export default function Landing() {
             from_user_message: inputText
         };
 
-        emailjs.send('service_4yg5cak', 'template_7irm4yt', templateParams, 'vXD0lGF3qBRvymnDw')
+        emailjs.send(EMAILJS.serviceId, EMAILJS.templateId, templateParams, EMAILJS.publicKey)
             .then((result) => {
                 console.log(result.text);
                 setEmailStatus('success');
